@@ -26,29 +26,31 @@ import { href } from "../lib/href";
     <form
       class="mt-10 max-w-xl bg-paper border border-line rounded-card p-6 space-y-4"
       method="post"
-      action={`mailto:${brand.email}`}
+      action={href("/book-send.php")}
       data-quote-form
     >
+      <input type="hidden" name="type" value="walkthrough" />
       <label class="block">
         <span class="text-[13px] font-semibold uppercase tracking-[0.06em] text-slate">Name</span>
-        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="name" required />
+        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="name" autocomplete="name" required />
       </label>
       <label class="block">
         <span class="text-[13px] font-semibold uppercase tracking-[0.06em] text-slate">Organisation</span>
-        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="org" />
+        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="org" autocomplete="organization" />
       </label>
       <label class="block">
         <span class="text-[13px] font-semibold uppercase tracking-[0.06em] text-slate">Email or phone</span>
-        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="contact" required />
+        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="contact" autocomplete="email" required />
       </label>
       <label class="block">
         <span class="text-[13px] font-semibold uppercase tracking-[0.06em] text-slate">Address</span>
-        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="address" />
+        <input class="mt-1 w-full min-h-12 border border-line rounded-card px-3" name="address" autocomplete="street-address" />
       </label>
       <label class="block">
         <span class="text-[13px] font-semibold uppercase tracking-[0.06em] text-slate">Notes</span>
         <textarea class="mt-1 w-full min-h-32 border border-line rounded-card px-3 py-2" name="notes"></textarea>
       </label>
+      <p class="hidden text-slate" data-quote-status></p>
       <button class="min-h-[56px] px-8 rounded-full bg-brass text-chalk font-semibold hover:bg-brass-h" type="submit">
         Request a walkthrough
       </button>
@@ -59,6 +61,7 @@ import { href } from "../lib/href";
   </article>
   <script>
     import { trackQuoteSubmitted } from "../lib/analytics";
+    import { href } from "../lib/href";
 
     function quoteServiceType() {
       const fromQuery = new URLSearchParams(window.location.search).get("service");
@@ -73,8 +76,50 @@ import { href } from "../lib/href";
       return "walkthrough";
     }
 
-    document.querySelector("[data-quote-form]")?.addEventListener("submit", () => {
-      trackQuoteSubmitted(quoteServiceType());
+    const form = document.querySelector<HTMLFormElement>("[data-quote-form]");
+    const status = document.querySelector<HTMLElement>("[data-quote-status]");
+    const sendUrl = href("/book-send.php");
+
+    form?.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const submit = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+      const fields = new FormData(form);
+      const payload = {
+        type: "walkthrough",
+        name: String(fields.get("name") || ""),
+        org: String(fields.get("org") || ""),
+        contact: String(fields.get("contact") || ""),
+        address: String(fields.get("address") || ""),
+        notes: String(fields.get("notes") || ""),
+        service: quoteServiceType(),
+      };
+
+      if (submit) submit.disabled = true;
+      if (status) {
+        status.classList.remove("hidden");
+        status.textContent = "Sending…";
+      }
+
+      try {
+        const res = await fetch(sendUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = (await res.json().catch(() => null)) as { ok?: boolean } | null;
+        if (!res.ok || !data?.ok) throw new Error("send failed");
+        trackQuoteSubmitted(payload.service);
+        if (status) {
+          status.textContent = "Request sent. A manager will confirm by phone or email.";
+        }
+        form.reset();
+      } catch {
+        if (status) {
+          status.textContent = "Could not send the request. Call or email the office and we will follow up.";
+        }
+      } finally {
+        if (submit) submit.disabled = false;
+      }
     });
   </script>
 </BaseLayout>

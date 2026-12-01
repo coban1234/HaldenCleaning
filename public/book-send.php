@@ -135,6 +135,68 @@ function send_to_google_workspace($to, $subject, $body, $replyTo) {
   return false;
 }
 
+$type = field($data, "type");
+if ($type === "walkthrough") {
+  $name = field($data, "name");
+  $contact = field($data, "contact");
+  $org = field($data, "org");
+  $address = field($data, "address");
+  $notes = field($data, "notes");
+  $service = field($data, "service");
+  if ($service === "") {
+    $service = "walkthrough";
+  }
+
+  if ($name === "" || $contact === "") {
+    http_response_code(400);
+    echo json_encode(["ok" => false, "error" => "Name and email or phone are required."]);
+    exit;
+  }
+
+  $email = filter_var($contact, FILTER_VALIDATE_EMAIL);
+  $ops = "office@haldencleaning.com";
+  $from = "HaldenCleaning <office@haldencleaning.com>";
+  $replyTo = $email ? $email : $ops;
+  $lines = [
+    "Name: $name",
+    "Organisation: $org",
+    "Contact: $contact",
+    "Address: $address",
+    "Service: $service",
+    "Notes: $notes",
+  ];
+  $body = implode("\n", $lines);
+  $opsBody = "New walkthrough request\n\n" . $body;
+  $opsOk = send_via_resend($ops, $from, "HaldenCleaning walkthrough — $name", $opsBody, $replyTo);
+  if (!$opsOk) {
+    $opsOk = send_to_google_workspace($ops, "HaldenCleaning walkthrough — $name", $opsBody, $replyTo);
+  }
+
+  $clientOk = false;
+  if ($email) {
+    $clientBody = "Hi $name,\n\nWe received your walkthrough request.\nA manager will confirm at this email.\n\n" . $body . "\n\nHaldenCleaning\n(604) 968-5835\n";
+    $clientHeaders = "From: HaldenCleaning <website@haldencleaning.com>\r\n";
+    $clientHeaders .= "Reply-To: $ops\r\n";
+    $clientHeaders .= "Content-Type: text/plain; charset=UTF-8\r\n";
+    $clientOk = @mail(
+      $email,
+      "HaldenCleaning walkthrough request received",
+      $clientBody,
+      $clientHeaders,
+      "-f website@haldencleaning.com"
+    );
+  }
+
+  if (!$opsOk && !$clientOk) {
+    http_response_code(502);
+    echo json_encode(["ok" => false, "error" => "Mail could not be sent."]);
+    exit;
+  }
+
+  echo json_encode(["ok" => true, "email" => $email ? $email : $contact]);
+  exit;
+}
+
 $name = field($data, "name");
 $email = filter_var(field($data, "email"), FILTER_VALIDATE_EMAIL);
 $phone = field($data, "phone");
