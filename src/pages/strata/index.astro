@@ -13,21 +13,21 @@ import { href } from "../../lib/href";
 
 <BaseLayout
   title={`Strata Cleaning Services Vancouver | ${brand.name}`}
-  description="Strata cleaning services in Vancouver and the Fraser Valley. Cleaning solutions for shared residential spaces, strata properties, and building common areas."
+  description="Strata cleaning in Vancouver and the Fraser Valley for lobbies, hallways and shared amenities. Set the scope with a walkthrough and receive visit reports."
   canonical="/strata/"
   cta="walkthrough"
-  jsonLd={serviceLd("Strata cleaning", "/strata/", "Strata common-area programmes with AGM-ready reporting.")}
+  jsonLd={serviceLd("Strata cleaning", "/strata/", "Cleaning for strata common areas and amenities, scoped per building and documented after visits.")}
 >
   <article class="mx-auto max-w-page px-5 md:px-8 py-8">
     <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Strata" }]} />
     <p class="mt-6 text-[11px] font-semibold tracking-[0.08em] uppercase text-euc">Strata</p>
     <h1 class="display mt-3 font-semibold fs-hero max-w-[20ch]">Strata cleaning services in Vancouver</h1>
     <p class="mt-3 max-w-[52ch] text-slate fs-lead">
-      Clean common areas help a building feel looked after. HaldenCleaning provides strata cleaning
-      across Vancouver and the Fraser Valley for lobbies, corridors, amenities, and related building
-      work such as dryer vents. Every visit is logged, photographed, and scored so property managers
-      and councils have a document for the AGM — not an opinion. Buildings are quoted after a
-      walkthrough, not through the house-cleaning form.
+      A clean lobby, hallway and shared amenity makes a difference to everyone who lives in the
+      building. HaldenCleaning provides strata cleaning across Vancouver and the Fraser Valley,
+      including common areas, amenities, caretaking and dryer-vent cleaning. We walk the property
+      with you, agree on the scope and schedule, and document each visit so managers and councils
+      can see what was completed. Request a building walkthrough for a quote.
     </p>
     <a
       href={href("/contact/?service=strata")}
@@ -41,7 +41,7 @@ import { href } from "../../lib/href";
   </article>
 
   <section class="mx-auto max-w-page px-5 md:px-8 pb-16" id="scope">
-    <h2 class="display font-semibold fs-h2 mb-6">Amenity checklist</h2>
+    <h2 class="display font-semibold fs-h2 mb-6">Build a scope around your building</h2>
     <ScopeBuilder client:load />
   </section>
 
@@ -58,7 +58,7 @@ import { href } from "../../lib/href";
   </section>
 
   <section class="mx-auto max-w-page px-5 md:px-8 pb-16">
-    <h2 class="display font-semibold fs-h2 mb-6">AGM-ready reporting</h2>
+    <h2 class="display font-semibold fs-h2 mb-6">Clear reports for managers and councils</h2>
     <InspectionReport />
   </section>
 

@@ -14,20 +14,20 @@ import { href } from "../../lib/href";
 
 <BaseLayout
   title={`Commercial Cleaning Services Vancouver | ${brand.name}`}
-  description="Commercial cleaning services in Vancouver and the Fraser Valley. Explore cleaning solutions for offices and commercial properties. Request a quote today."
+  description="Office and retail cleaning in Vancouver and the Fraser Valley. Tell us about your space and schedule, then get a clear scope and quote after a walkthrough."
   canonical="/commercial/"
   cta="walkthrough"
-  jsonLd={serviceLd("Commercial cleaning", "/commercial/", "Commercial janitorial with audit-ready documentation.")}
+  jsonLd={serviceLd("Commercial cleaning", "/commercial/", "Cleaning for offices and retail spaces, with a scope and quote confirmed after a walkthrough.")}
 >
   <article class="mx-auto max-w-page px-5 md:px-8 py-8">
     <Breadcrumbs items={[{ href: "/", label: "Home" }, { label: "Commercial" }]} />
     <p class="mt-6 text-[11px] font-semibold tracking-[0.08em] uppercase text-euc">Commercial</p>
     <h1 class="display mt-3 font-semibold fs-hero max-w-[18ch]">Commercial cleaning services in Vancouver</h1>
     <p class="mt-3 max-w-[52ch] text-slate fs-lead">
-      A clean workplace supports a professional environment for employees, customers, and visitors.
-      HaldenCleaning provides commercial cleaning for offices, retail, and documented green-cleaning
-      programmes across Vancouver and the Fraser Valley. A walkthrough confirms the monthly figure —
-      buildings are not booked through the house-cleaning form.
+      We clean offices and retail spaces across Vancouver and the Fraser Valley. Tell us about your
+      building, the areas that need attention and how often you need service. We will walk through
+      the space with you, agree on the checklist and schedule, and prepare a quote. Commercial
+      cleaning is arranged separately from home-cleaning bookings.
     </p>
     <a
       href={href("/contact/?service=commercial")}
@@ -41,7 +41,7 @@ import { href } from "../../lib/href";
   </article>
 
   <section class="mx-auto max-w-page px-5 md:px-8 pb-16" id="scope">
-    <h2 class="display font-semibold fs-h2 mb-6">Build the scope</h2>
+    <h2 class="display font-semibold fs-h2 mb-6">Plan a cleaning programme for your space</h2>
     <ScopeBuilder client:load />
     <div class="mt-8">
       <table class="w-full bg-paper border border-line rounded-card tabular">
@@ -80,10 +80,11 @@ import { href } from "../../lib/href";
   </section>
 
   <section class="mx-auto max-w-page px-5 md:px-8 pb-16">
-    <h2 class="display font-semibold fs-h2 mb-2">Mobilisation</h2>
+    <h2 class="display font-semibold fs-h2 mb-2">Getting started</h2>
     <p class="text-slate max-w-[66ch] mb-6">
-      Site assessment within 48 hours. Scope and quote within 5 business days. Crews mobilised in 7–10
-      days for standard contracts, 30–60 days for larger ones.
+      We arrange a site assessment, confirm the scope and schedule, and send a quote. For standard
+      contracts, the current target is to assess within 48 hours, send the scope within five business
+      days, and begin service in 7–10 days. Larger contracts may need 30–60 days to mobilise.
     </p>
     <h2 class="display font-semibold fs-h2 mb-6">What you receive</h2>
     <InspectionReport />

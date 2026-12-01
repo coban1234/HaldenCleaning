@@ -16,17 +16,17 @@ export const areas: Area[] = [
     photo:
       "https://images.unsplash.com/photo-1559511260-66a654ae982a?auto=format&fit=crop&w=1400&q=80",
     intro:
-      "Flat-rate home cleaning across Vancouver — from Kits walk-ups to downtown condos — with the full room-by-room scope published before you book.",
+      "Looking for house cleaning in Vancouver? Choose a one-time or recurring visit, review the room-by-room checklist and see your flat rate before you book.",
     stock:
-      "Vancouver’s housing stock is split between pre-war wood-frame houses in Kitsilano, Mount Pleasant and Grandview, concrete towers downtown and in the West End, and low-rise walk-ups east of Main. A typical booking is a two-bedroom condo of about 800–1,000 sq ft, or a three-bedroom character house with original fir floors that need a different mop pass than vinyl.",
+      "We clean houses, condos and apartments across Vancouver. Let us know the size of your home and what kind of cleaning you need so you can choose the right service.",
     access:
-      "Parking is the operational constraint. West End and downtown jobs usually mean loading-zone timing, elevator bookings, and fob instructions written into the booking — not a notes box. Street-parking neighbourhoods west of Granville need a 15-minute arrival window, not a clock-in at the door.",
-    mix: "Condo versus detached mix is roughly even on our Vancouver book. Condos convert faster (less square footage, clearer access). Houses take longer per visit and are where add-ons — ovens, interior windows, patio — actually show up on the invoice.",
+      "When booking, share any parking instructions, elevator reservations or building access details. This gives the team the information it needs to plan the visit.",
+    mix: "Choose weekly, bi-weekly or monthly recurring cleaning, or book a one-time visit. Standard, deep and move-in or move-out cleaning each have a clear checklist and published price.",
     body: [
-      "Vancouver buyers compare quotes more carefully than any other municipality we work. The reason is density of competitors, not pickiness: a two-bedroom in Mount Pleasant can attract five hourly quotes in a weekend. Publishing a flat rate with the kitchen, bathroom and living-room checks visible is how we stay in that comparison without racing the lowest hourly number.",
-      "Older wood-frame homes (Kits, Dunbar, Hastings Sunrise) accumulate grease on kitchen cabinet fronts and dust on picture-rail moulding that a 90-minute “standard” hour-rate visit never reaches. Those houses are why the checkpoint list exists. If a cleaner cannot tell you whether window tracks are in the base price, the invoice will.",
-      "Downtown and Olympic Village towers add a second constraint: building rules. Many strata require certificates of insurance on file, elevator pads, and a named person at the desk. We keep WCB, bonding and liability current for that reason — not as a badge, as a gate.",
-      "Typical two-bed, two-bath Vancouver condo: a standard visit is modelled at just over three hours with two people. That is the $225-class booking on a bi-weekly cadence, not an hourly guess. If the home takes longer, that is our problem, not your invoice.",
+      "For regular upkeep, choose a weekly, bi-weekly or monthly house cleaning. The calculator shows how the visit frequency affects your price before you book.",
+      "If your home needs extra attention, a deep clean includes more detail than a standard visit. For an empty or nearly empty home, move-in and move-out cleaning includes inside cabinets, oven and fridge.",
+      "You can review the room-by-room checklist before confirming your service. Optional extras, such as inside the oven or fridge on a standard clean, are listed separately with their prices.",
+      "We serve Vancouver as well as Burnaby, Richmond, North Vancouver, Surrey and Coquitlam. Residential cleaning prices are published online, so you can check the scope and cost before choosing a visit.",
     ],
   },
   {

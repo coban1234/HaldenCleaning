@@ -21,9 +21,9 @@ const wordCount = [area.intro, area.stock, area.access, area.mix, ...area.body]
   .split(/\s+/).length;
 
 const facts = [
-  { title: "Building stock", body: area.stock },
-  { title: "Parking and access", body: area.access },
-  { title: "Condo versus detached", body: area.mix },
+  { title: "Homes we clean", body: area.stock },
+  { title: "Before your visit", body: area.access },
+  { title: "Choose a service", body: area.mix },
 ];
 ---
 
@@ -74,9 +74,9 @@ const facts = [
 
   <section class="mx-auto max-w-page px-5 md:px-8 pb-12 md:pb-16">
     <div class="grid gap-3 md:grid-cols-3 md:gap-0 md:items-stretch mb-8">
-      <h2 class="display font-semibold fs-h2">On the ground</h2>
+      <h2 class="display font-semibold fs-h2">House cleaning in {area.name}</h2>
       <p class="text-slate md:col-span-2 md:flex md:items-center md:border-l md:border-line md:pl-8">
-        What the housing stock actually is, how we get in, and what books here.
+        A clear plan for the type of home, service and access details you share when booking.
       </p>
     </div>
     <div class="bg-paper border border-line rounded-card overflow-hidden divide-y divide-line">
@@ -94,9 +94,9 @@ const facts = [
   <section class="border-y border-line bg-paper">
     <div class="mx-auto max-w-page px-5 md:px-8 py-12 md:py-16">
       <div class="grid gap-3 md:grid-cols-3 md:gap-0 md:items-stretch mb-8">
-        <h2 class="display font-semibold fs-h2">How we work here</h2>
+        <h2 class="display font-semibold fs-h2">A straightforward cleaning visit</h2>
         <p class="text-slate md:col-span-2 md:flex md:items-center md:border-l md:border-line md:pl-8">
-          The same published scope in {area.name}. The local constraints are what change.
+          The checklist and published pricing help you know what to expect before the team arrives.
         </p>
       </div>
       <ol class="border border-line rounded-card overflow-hidden grid md:grid-cols-2">
@@ -123,9 +123,9 @@ const facts = [
 
   <section class="mx-auto max-w-page px-5 md:px-8 pb-12 md:pb-16">
     <div class="grid gap-3 md:grid-cols-3 md:gap-0 md:items-stretch mb-8">
-      <h2 class="display font-semibold fs-h2">Flat rates for this area</h2>
+      <h2 class="display font-semibold fs-h2">House cleaning prices in {area.name}</h2>
       <p class="text-slate md:col-span-2 md:flex md:items-center md:border-l md:border-line md:pl-8">
-        Same published table across the region. No municipal surcharge.
+        Residential prices are the same across our listed service areas, with no municipal surcharge.
       </p>
     </div>
     <QuoteTable />

@@ -17,7 +17,7 @@ const twoTwo = quotePrice(2, 2, "standard", "biweekly");
 
 <BaseLayout
   title={`House Cleaning Services in Vancouver | ${brand.name}`}
-  description="Book residential cleaning in Vancouver and the Fraser Valley. Explore standard, deep, and move-out cleaning with transparent pricing and clear checklists."
+  description="Book house cleaning in Vancouver and the Fraser Valley. Choose recurring, deep, move-in or move-out cleaning, see what is included and check your price online."
   canonical="/home-cleaning/"
   jsonLd={serviceLd(
     "House cleaning",
@@ -31,15 +31,14 @@ const twoTwo = quotePrice(2, 2, "standard", "biweekly");
       <div>
         <p class="text-[11px] font-semibold tracking-[0.08em] uppercase text-euc">Residential</p>
         <h1 class="display mt-3 font-semibold fs-hero max-w-[16ch] md:max-w-none">
-          Professional house cleaning services in Vancouver
+          House cleaning in Vancouver, made easier
         </h1>
       </div>
       <div class="md:pt-8">
         <p class="text-ink fs-lead">
-          A clean home should be easy to maintain. HaldenCleaning offers residential cleaning across
-          Vancouver and the Fraser Valley, with straightforward booking, clear checklists, and
-          transparent flat-rate pricing. Choose regular house cleaning, a deep clean, or move-out
-          cleaning to match your home.
+          Whether you need regular help around the house, a deeper clean, or a fresh start before or
+          after a move, you can choose the service that fits your home. Review the room-by-room
+          checklist, see your flat rate, and book online across Vancouver and the Fraser Valley.
         </p>
         <p class="mt-4 tabular text-slate text-[15px]">
           2 bed, 2 bath · bi-weekly from
@@ -69,8 +68,8 @@ const twoTwo = quotePrice(2, 2, "standard", "biweekly");
   <section class="mx-auto max-w-page px-5 md:px-8 pb-12" id="quote">
     <h2 class="display font-semibold fs-h2">Pricing</h2>
     <p class="mt-2 text-slate max-w-[66ch]">
-      Four questions. One flat number. Price is based on bedrooms, bathrooms, service level, and how
-      often you clean. No email required to see it.
+      Tell us the number of bedrooms and bathrooms, choose a service and visit frequency, and see
+      your price before you book. No email is needed.
     </p>
     <div class="mt-8">
       <QuoteWidget />
@@ -80,13 +79,13 @@ const twoTwo = quotePrice(2, 2, "standard", "biweekly");
   <section class="mx-auto max-w-page px-5 md:px-8 pb-16">
     <h2 class="display font-semibold fs-h2">What is included</h2>
     <p class="mt-2 text-slate max-w-[40rem] mb-8">
-      Select a room. See what is included, what is not, and what each add-on costs.
+      Use the room-by-room checklist to see what your visit includes and which extras are available.
     </p>
     <RoomExplorer />
   </section>
 
   <section class="mx-auto max-w-page px-5 md:px-8 pb-16">
-    <h2 class="display font-semibold fs-h2">Residential cleaning options</h2>
+    <h2 class="display font-semibold fs-h2">Choose the right house cleaning service</h2>
     <div class="mt-6 grid md:grid-cols-2 gap-4">
       {
         residentialServices.map((s) => (
