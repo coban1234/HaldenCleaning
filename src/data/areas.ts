@@ -35,17 +35,17 @@ export const areas: Area[] = [
     photo:
       "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80",
     intro:
-      "House and condo cleaning in Burnaby, Metrotown and Brentwood — flat rate, same team, published scope.",
+      "House cleaning in Burnaby for Metrotown and Brentwood condos, the heights bungalows, and townhouses in Edmonds. Review the checklist and see your flat rate before you book.",
     stock:
-      "Burnaby splits three ways: the Metrotown and Brentwood tower belts, the 1950s–70s bungalows on the heights, and newer townhouse clusters in Edmonds and the Big Bend fringe. Square footage runs larger than Vancouver proper. A “2 bed” in Burnaby is often a 1,100 sq ft townhouse with a garage landing, not an 800 sq ft condo.",
+      "We clean condos around Metrotown and Brentwood, 1950s–70s bungalows on the heights, and townhouses in Edmonds and the Big Bend fringe. A two-bedroom in Burnaby is often a townhouse of about 1,100 sq ft, larger than a typical Vancouver condo.",
     access:
-      "Townhouse complexes usually have visitor parking that is signed and enforced. We need the stall number and any gate code in the booking. High-rises around Metrotown follow the same elevator-booking pattern as Vancouver downtown.",
-    mix: "More townhomes than Vancouver, more family-sized kitchens, more pets. Recurring bi-weekly is the dominant cadence — Burnaby households book a rhythm, not a one-off.",
+      "Townhouse complexes usually have signed visitor parking. Include the stall number and any gate code when you book. High-rises around Metrotown may need elevator reservations, as downtown Vancouver buildings do.",
+    mix: "Burnaby bookings are often family townhomes on a weekly or bi-weekly schedule. Standard, deep and move-in or move-out cleaning each have a published checklist and price.",
     body: [
-      "Burnaby is where the same-people claim is tested. School-run households notice when a different person arrives. We schedule crews against postal-code clusters (V5A–V5J) so recurring Burnaby days stay Burnaby days.",
-      "Metrotown strata buildings increasingly ask for green-cleaning documentation even on residential suites when the building is pursuing BOMA or LEED credits in common areas. SDS sheets for the products used in-suite are available on request.",
-      "The heights bungalows (Capitol Hill, Burnaby North) have original tile baths and older grout. Deep-clean versus standard is a real difference here: standard spots the grout, deep descale the shower glass and treats grout. That distinction is in the comparison table, not in adjectives.",
-      "A typical Burnaby 3-bed, 2-bath townhouse on a bi-weekly standard visit is modelled against the 3-bed published rate, not a Vancouver condo rate. If your home is larger than the table, we walk it. We do not invent a number.",
+      "House cleaning in Burnaby is planned on a local route so recurring visits can stay on Burnaby days. That helps a familiar team return when the schedule allows.",
+      "Some Metrotown buildings ask for product information when a suite is cleaned. Safety data sheets for in-suite products are available on request.",
+      "Capitol Hill and Burnaby North bungalows often have original tile baths. A deep clean includes more grout and shower-glass work than a standard visit; that difference is listed in the comparison table.",
+      "A typical Burnaby three-bedroom, two-bath townhouse is quoted from the published three-bed rate. If the home is larger than the table, we confirm the price after a walkthrough.",
     ],
   },
   {
@@ -54,17 +54,17 @@ export const areas: Area[] = [
     photo:
       "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80",
     intro:
-      "Flat-rate home cleaning in Richmond — City Centre condos, Steveston houses, and the arterial townhome rows.",
+      "House cleaning in Richmond for City Centre condos, Steveston and Terra Nova houses, and townhome rows. Choose a visit, review the checklist and see the flat rate before you book.",
     stock:
-      "Richmond’s stock is newer than Vancouver’s on average: 1990s–2010s wood-frame houses in Steveston and Terra Nova, concrete pods along No. 3 Road, and a large share of households where English is a second language at the door. Kitchens run larger. Shoe-off culture is the default, which we follow.",
+      "Much of Richmond’s housing is newer: 1990s–2010s houses in Steveston and Terra Nova, concrete buildings along No. 3 Road, and condos near the Canada Line. Kitchens are often larger, and shoe-off households are common.",
     access:
-      "Most houses have driveways. Condos along the Canada Line need elevator bookings at peak. We collect building access in the booking form, not after arrival.",
-    mix: "A high share of multi-generational houses. Move-out cleaning is common around lease turnover near the bridgeheads and City Centre.",
+      "Most houses have driveways. Condos along the Canada Line may need elevator bookings at peak times. Share building access when you book so the team can plan the visit.",
+    mix: "Multi-generational houses are common. Move-in and move-out cleaning is often booked around lease turnover near City Centre and the bridgeheads.",
     body: [
-      "Richmond bookings fail when a cleaner cannot communicate at the door. We staff Richmond with crews used to households where the decision-maker is not the person who lets us in, including English and Mandarin at the door.",
-      "Steveston and Terra Nova houses often include a wok station or extra gas burner that a generic “kitchen” bullet does not cover. The kitchen list includes cooktop and knobs, exterior of all appliances, and the backsplash — grease is the actual work, not the sink.",
-      "City Centre condos are closer to Vancouver downtown in size and in strata rules. Insurance and WCB documents are on file for buildings that ask.",
-      "Published Richmond rates are the same flat table as the rest of the region. We do not add a Richmond surcharge. Travel is built into the model.",
+      "House cleaning in Richmond is staffed for households where more than one language may be used at the door, including English and Mandarin.",
+      "Steveston and Terra Nova kitchens often have a wok burner or extra cooktop. The kitchen checklist includes the cooktop, knobs, appliance exteriors and backsplash.",
+      "City Centre condos follow similar building rules to downtown Vancouver. Insurance and WCB documents are on file when a building asks for them.",
+      "Residential prices in Richmond use the same published table as the rest of our service areas, with no municipal surcharge.",
     ],
   },
   {
@@ -73,17 +73,17 @@ export const areas: Area[] = [
     photo:
       "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1400&q=80",
     intro:
-      "Home cleaning on the North Shore — Lonsdale condos, Lynn Valley houses, Deep Cove access realities included.",
+      "House cleaning in North Vancouver for Lonsdale condos, Lynn Valley houses and Deep Cove homes. Stairs, parking and access details are part of the booking, not extras at the door.",
     stock:
-      "North Vancouver mixes Lonsdale corridor towers, post-war houses climbing the hill, and larger family homes in Lynn Valley and Windsor Park. Stairs are not a footnote. Many homes have a lower entry, a main floor, and a converted basement suite we are not booked to enter unless you say so.",
+      "North Vancouver mixes Lonsdale corridor towers, post-war houses on the hill, and larger family homes in Lynn Valley and Windsor Park. Many homes have a lower entry, a main floor and a basement suite that we clean only if it is included in the booking.",
     access:
-      "Street parking on the hill is tight and often by permit. Deep Cove and Dollarton add travel time we already priced into the flat rate — we do not add a North Shore fee at the door. Include parking instructions and dog details; both are first-class booking fields.",
-    mix: "More detached homes than Vancouver. More pets. More “please don’t go in the office” rooms, which we need listed so the scope stays honest.",
+      "Street parking on the hill is often tight or permit-only. Deep Cove and Dollarton travel is included in the published rate — there is no North Shore surcharge. Include parking instructions and pet details when you book.",
+    mix: "Detached homes and pets are more common than in Vancouver. If some rooms should be skipped, list them so the checklist and price stay accurate.",
     body: [
-      "A North Shore standard visit that ignores the staircase dust and the entry grit from hiking shoes will look unfinished. Hall checks include banister, floors, and the shoe area. If that is not in someone else’s quote, their hourly number is not comparable.",
-      "Lower Lonsdale strata buildings behave like downtown Vancouver: elevator bookings, COI on file, fobs. Upper Cap and Braemar houses behave like Burnaby heights: driveway, longer visit, more add-ons.",
-      "Weather is a scope factor. Mud season is real. We do not charge extra for a wet entry on a recurring visit; that is the job. Post-renovation drywall dust is a different service.",
-      "North Vancouver is covered on a clustered schedule so recurring visits are not a special trip. The same people return as the route allows — illness and holidays still exist.",
+      "A standard house cleaning in North Vancouver includes halls, banisters and the shoe area. Hiking-season grit at the entry is part of a regular visit.",
+      "Lower Lonsdale buildings may need elevator bookings, fobs and insurance on file. Upper Capilano and Braemar houses are usually driveway visits with a longer checklist.",
+      "Wet entries in mud season are included on a recurring visit. Post-renovation drywall dust is a different service.",
+      "North Vancouver recurring cleaning is scheduled on a clustered route so visits are not treated as a special trip.",
     ],
   },
   {
@@ -92,17 +92,17 @@ export const areas: Area[] = [
     photo:
       "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80",
     intro:
-      "Flat-rate house cleaning in Surrey — Whalley towers, Fleetwood and Newton family homes, South Surrey larger lots.",
+      "Cleaning services in Surrey for Whalley towers, Fleetwood and Newton family homes, and larger South Surrey lots. Choose house cleaning, review the checklist and see your flat rate before you book.",
     stock:
-      "Surrey is the largest book by area. Housing runs from SkyTrain-oriented towers in Whalley and King George, to 1990s–2010s family houses in Fleetwood, Newton and Cloverdale, to larger South Surrey and Grandview lots. Square footage and driveway mud are the two things hourly quotes get wrong.",
+      "Surrey housing runs from SkyTrain-area towers in Whalley and King George, to family houses in Fleetwood, Newton and Cloverdale, to larger lots in South Surrey and Grandview. Home size and muddy driveways are the details hourly quotes often miss.",
     access:
-      "Most houses have driveways. Towers need the same elevator protocol as Vancouver. Cul-de-sacs in newer developments sometimes have visitor-parking limits — put the stall in the booking.",
-    mix: "Family houses dominate. Recurring weekly and bi-weekly outperform one-time. Move-out volume is high around rental turnover in Whalley and Guildford.",
+      "Most houses have driveways. Towers need elevator bookings like Vancouver. Newer cul-de-sacs may have visitor-parking limits — include the stall when you book.",
+    mix: "Family houses and weekly or bi-weekly cleaning are the most common bookings. Move-out cleaning is frequent around rental turnover in Whalley and Guildford.",
     body: [
-      "A four-bed Surrey house quoted as “four hours, two cleaners” without a room list is how invoices grow. Our 4-bed, 3-bath published rate exists so that conversation happens before the visit, not after.",
-      "South Surrey kitchens and bonus rooms push a standard visit toward the top of the table. If the home is 5-bed or has a legal suite you want cleaned, that is a walkthrough, not a guess. The site will not invent a fifth-bedroom price.",
-      "Surrey and the eastern Burnaby edge are covered on a clustered route. Languages at the door include English and Punjabi. That is operational, not decorative.",
-      "Parkade and townhouse-complex rules in City Centre buildings are closer to commercial work than to a Kits walk-up. If your strata desk needs COI, we send it before the first visit.",
+      "Cleaning services in Surrey are quoted from the published room-by-room table, including the 4-bed, 3-bath rate, so the price is agreed before the visit.",
+      "South Surrey kitchens and bonus rooms can sit at the top of the standard table. Five-bedroom homes and legal suites are quoted after a walkthrough.",
+      "Surrey and the eastern Burnaby edge are covered on a clustered route. English and Punjabi are both used at the door where needed.",
+      "City Centre towers and townhouse complexes may need certificates of insurance. We send those before the first visit when the building asks.",
     ],
   },
   {
@@ -111,17 +111,17 @@ export const areas: Area[] = [
     photo:
       "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1400&q=80",
     intro:
-      "Home cleaning in Coquitlam — Burquitlam towers, Westwood Plateau houses, Maillardville character stock.",
+      "Cleaning services in Coquitlam for Burquitlam towers, Westwood Plateau and Burke Mountain houses, and Maillardville homes. Review the checklist and published price before you book.",
     stock:
-      "Coquitlam’s book is towers along the Evergreen Line, family houses in Westwood Plateau and Burke Mountain, and older, smaller homes in Maillardville. Elevation and stairs again. Many Plateau houses have three floors of living space that a bedroom-count quote underprices if you are guessing hourly.",
+      "Coquitlam includes towers along the Evergreen Line, family houses in Westwood Plateau and Burke Mountain, and older, smaller homes in Maillardville. Many Plateau houses have three floors, so bedroom count alone can understate the work.",
     access:
-      "Gated Plateau streets and visitor parking in Burquitlam towers are the two access patterns. Gate codes and elevator bookings go in the form.",
-    mix: "Growing share of new-condo bookings near Burquitlam and Coquitlam Centre, and a stable family-house recurring book up the hill.",
+      "Gated Plateau streets and visitor parking in Burquitlam towers are the two common access patterns. Gate codes and elevator bookings go in the form.",
+    mix: "New-condo bookings are common near Burquitlam and Coquitlam Centre, with recurring family-house cleaning up the hill.",
     body: [
-      "Burke Mountain and Westwood Plateau homes are where “2 bed, 2 bath” on a form can still mean 2,400 sq ft. We ask square footage in booking step 1 for that reason. If the number and the bedroom count disagree, we call before we confirm a flat rate.",
-      "Maillardville’s older homes have similar kitchen-grease and bathroom-limescale profiles to Vancouver character stock. Deep-clean is the honest first visit if the home has not been professionally cleaned in a year.",
-      "Coquitlam strata towers along the Evergreen Line are new enough that move-in cleaning is a regular job: construction dust, sticker residue, tracks. That is the move-in / move-out service, not a standard recurring visit with extra adjectives.",
-      "Coquitlam is covered with Burnaby days adjacent, so a Coquitlam recurring visit is not a special trip with a special fee.",
+      "Cleaning services in Coquitlam start with an honest size check. Burke Mountain and Westwood Plateau homes listed as two-bedroom can still be over 2,000 sq ft; we confirm square footage before locking a flat rate.",
+      "Maillardville’s older kitchens and baths often need a deep clean as the first visit if the home has not been professionally cleaned in a year.",
+      "Evergreen Line towers are new enough that move-in cleaning is common: construction dust, sticker residue and window tracks. That is the move-in and move-out service, not a standard recurring visit.",
+      "Coquitlam is scheduled alongside nearby Burnaby days, so a recurring visit is not a special trip with a special fee.",
     ],
   },
 ];
